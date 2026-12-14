@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUNREEL — Reef Fishing Championship</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; background:#0353a4; min-height:100vh; font-family:Arial, Helvetica, sans-serif; }
+  body { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:0; }
+  #wrap { width:min(1280px, 100vw, calc(100vh * 1280 / 480)); }
+  @media (max-height: 540px) { #hint { display:none; } canvas { border-radius:0; } }
+  canvas { display:block; width:100%; height:auto; aspect-ratio:1280/480; border-radius:14px;
+           box-shadow:0 14px 44px rgba(0,0,0,.45); background:#7ee7ff; touch-action:none; cursor:pointer; }
+  #hint { color:#e0fbfc; font-weight:700; font-size:16px; text-align:center; margin:0; }
+  #hint b { color:#ffd60a; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="480" aria-label="SUNREEL reef fishing game"></canvas>
+</div>
+<p id="hint"><b>HOLD SPACE / MOUSE</b> cast &amp; reel · press on <b>!</b> to hook · <b>1/2/3</b> spots · <b>B</b> shop · <b>C</b> album · <b>H</b> help · <b>M</b> mute</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
